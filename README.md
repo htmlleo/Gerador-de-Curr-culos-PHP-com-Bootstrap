@@ -4,11 +4,12 @@ Sistema web para geração de currículos profissionais formatados, desenvolvido
 
 ---
 
-## Desenvolvedor
+## Desenvolvedores
 
-**Leonardo Estevão Alves**  
-Registro Acadêmico: **00250458-1**
-
+Leonardo Estevão Alves 
+Registro Acadêmico: 00250458-1
+Vinicius Correia De Andrade 
+Registro Acadêmico: 251953-1
 ---
 
 ## Objetivo
